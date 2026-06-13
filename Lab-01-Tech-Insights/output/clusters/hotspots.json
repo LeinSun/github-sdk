@@ -1,0 +1,296 @@
+{
+  "mode": "llm",
+  "top_k": 6,
+  "hotspots": [
+    {
+      "hotspot_id": "H01",
+      "title": "Rivian R2 正式发布，CEO 公开路线图",
+      "summary": "Rivian R2 正式亮相，CEO RJ Scaringe 公布后续车型计划，工程师 Jason Fenske 亲测体验给出深度评测，标志 Rivian 从小众进入大众市场的关键转折点。",
+      "category": "trend",
+      "overall_heat_score": 88,
+      "coverage": {
+        "source_count": 2,
+        "companies": [
+          "Rivian"
+        ],
+        "platforms": [
+          "insideevs"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "R2 是 Rivian 进入大众市场的核心产品",
+        "CEO 公开后续车型路线图意义重大",
+        "工程师深度评测引发广泛讨论"
+      ],
+      "samples": [
+        {
+          "platform": "insideevs",
+          "title": "The Rivian R2 Is Finally Here. The CEO Just Shared When To Expect More Models",
+          "url": "https://insideevs.com/news/",
+          "published_at": "2026-06-12T21:42:12Z",
+          "company": "Rivian",
+          "signal_level": "A"
+        },
+        {
+          "platform": "insideevs",
+          "title": "'I Want To Own It': What Engineering Explained's Jason Fenske Thought Of The Rivian R2",
+          "url": "https://insideevs.com/news/",
+          "published_at": "2026-06-12T17:59:33Z",
+          "company": "Rivian",
+          "signal_level": "A"
+        }
+      ]
+    },
+    {
+      "hotspot_id": "H02",
+      "title": "SpaceX IPO 创历史：上市首日涨 19%，马斯克成全球首位万亿富翁",
+      "summary": "SpaceX 完成 IPO，首日收涨 19%，马斯克身家突破万亿美元大关，成全球首位万亿级富翁。TechCrunch 多篇实时更新跟踪全程，科技圈与资本市场高度关注。",
+      "category": "trend",
+      "overall_heat_score": 95,
+      "coverage": {
+        "source_count": 3,
+        "companies": [
+          "SpaceX"
+        ],
+        "platforms": [
+          "techcrunch-transport"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "SpaceX IPO 是 2026 年最大科技资本事件",
+        "马斯克万亿富翁里程碑全球媒体关注",
+        "上市首日 19% 涨幅超预期"
+      ],
+      "samples": [
+        {
+          "platform": "techcrunch-transport",
+          "title": "SpaceX IPO closes up 19% and delivers the world's first trillionaire",
+          "url": "https://techcrunch.com/",
+          "published_at": "2026-06-12T20:20:00Z",
+          "company": "SpaceX",
+          "signal_level": "B"
+        },
+        {
+          "platform": "techcrunch-transport",
+          "title": "SpaceX IPO: Live updates on everything you need to know",
+          "url": "https://techcrunch.com/",
+          "published_at": "2026-06-12T23:15:14Z",
+          "company": "SpaceX",
+          "signal_level": "B"
+        },
+        {
+          "platform": "techcrunch-transport",
+          "title": "The SpaceX IPO has finally arrived — here's what TechCrunch editors think so far",
+          "url": "https://techcrunch.com/",
+          "published_at": "2026-06-12T20:08:57Z",
+          "company": "SpaceX",
+          "signal_level": "B"
+        }
+      ]
+    },
+    {
+      "hotspot_id": "H03",
+      "title": "BYD 全球充电基础设施扩张：1500kW 闪充首出中国",
+      "summary": "BYD 在澳大利亚部署首台中国以外 1500kW 超级快充桩，同时在匈牙利最大储能项目上线，欧洲 Dolphin G DM-i 正式公布价格，BYD 全球化战略从产品出海向基础设施布局全面提速。",
+      "category": "trend",
+      "overall_heat_score": 85,
+      "coverage": {
+        "source_count": 3,
+        "companies": [
+          "BYD"
+        ],
+        "platforms": [
+          "cnevpost",
+          "carnewschina",
+          "thedriven"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "BYD 充电基础设施出海是竞争格局变化信号",
+        "匈牙利储能项目标志 B 端能源业务国际化",
+        "Dolphin G 欧洲定价对竞争对手有重要参考意义"
+      ],
+      "samples": [
+        {
+          "platform": "thedriven",
+          "title": "BYD deploys first 1,500 kW Flash Charger outside of China",
+          "url": "https://thedriven.io/",
+          "published_at": "2026-06-13T01:24:40Z",
+          "company": "BYD",
+          "signal_level": "B"
+        },
+        {
+          "platform": "cnevpost",
+          "title": "BYD energy storage powers Hungary's largest battery project online",
+          "url": "https://cnevpost.com/",
+          "published_at": "2026-06-13T03:54:39Z",
+          "company": "BYD",
+          "signal_level": "S"
+        },
+        {
+          "platform": "carnewschina",
+          "title": "BYD Dolphin G DM-i revealed prices for Europe with deliveries set for autumn",
+          "url": "https://carnewschina.com/",
+          "published_at": "2026-06-12T11:16:50Z",
+          "company": "BYD",
+          "signal_level": "S"
+        }
+      ]
+    },
+    {
+      "hotspot_id": "H04",
+      "title": "新一代电动车型密集发布：丰田皮卡、BMW M3/Neue Klasse、保时捷大型 SUV",
+      "summary": "过去24小时，丰田发布首款硬派 EV 皮卡（起价 $60,000 以下），BMW 确认 M3 电动版即将到来并发布 Neue Klasse M 赛车概念，保时捷最大电动 SUV 获澳洲销售许可，EV 产品线向更多细分市场延伸。",
+      "category": "trend",
+      "overall_heat_score": 82,
+      "coverage": {
+        "source_count": 4,
+        "companies": [
+          "Toyota",
+          "BMW",
+          "Porsche"
+        ],
+        "platforms": [
+          "electrek",
+          "insideevs",
+          "thedriven",
+          "theverge-transport"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "丰田首款 BOF EV 皮卡标志传统大厂全面电气化",
+        "BMW M3 电动版是高性能 EV 市场重要信号",
+        "多品牌同步推新显示全球 EV 竞争加速"
+      ],
+      "samples": [
+        {
+          "platform": "electrek",
+          "title": "Toyota opens orders for its first body-on-frame EV pickup, starting at under $60,000",
+          "url": "https://electrek.co/",
+          "published_at": "2026-06-12T21:00:00Z",
+          "company": "Toyota",
+          "signal_level": "A"
+        },
+        {
+          "platform": "insideevs",
+          "title": "The Electric BMW M3 Is Coming. Here's What It Might Look Like",
+          "url": "https://insideevs.com/",
+          "published_at": "2026-06-12T13:00:00Z",
+          "company": "BMW",
+          "signal_level": "A"
+        },
+        {
+          "platform": "theverge-transport",
+          "title": "BMW's Neue Klasse M concept brings next-gen EV tech to motorsports",
+          "url": "https://www.theverge.com/",
+          "published_at": "2026-06-12T13:00:00Z",
+          "company": "BMW",
+          "signal_level": "B"
+        },
+        {
+          "platform": "thedriven",
+          "title": "Porsche's biggest electric car, with 3.5 tonne towing capacity, approved for sale in Australia",
+          "url": "https://thedriven.io/",
+          "published_at": "2026-06-13T01:26:03Z",
+          "company": "Porsche",
+          "signal_level": "B"
+        }
+      ]
+    },
+    {
+      "hotspot_id": "H05",
+      "title": "固态电池技术突破：SOLiTHOR 465 Wh/kg，A123/Dukosi BMS 集成验证",
+      "summary": "SOLiTHOR 固态电解质在堆叠级达到 465 Wh/kg 并通过钉刺测试，Dukosi 与 A123 联合 Nuvation 在 BESS POC 中验证芯片级无接触电芯监测方案，固态电池商业化可行性持续升级。",
+      "category": "single",
+      "overall_heat_score": 78,
+      "coverage": {
+        "source_count": 1,
+        "companies": [
+          "SOLiTHOR",
+          "A123",
+          "Dukosi"
+        ],
+        "platforms": [
+          "chargedevs"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "465 Wh/kg 堆叠级密度是固态电池里程碑",
+        "通过钉刺测试是安全合规的关键指标",
+        "BMS 芯片集成突破推动大规模 BESS 应用"
+      ],
+      "samples": [
+        {
+          "platform": "chargedevs",
+          "title": "SOLiTHOR's solid-state electrolyte hits 465 Wh/kg at stack level, passes nail penetration test",
+          "url": "https://chargedevs.com/",
+          "published_at": "2026-06-12T15:36:23Z",
+          "company": "SOLiTHOR",
+          "signal_level": "B"
+        },
+        {
+          "platform": "chargedevs",
+          "title": "Dukosi, A123 and Nuvation combine chip-on-cell contactless monitoring with LFP cells in BESS proof of concept",
+          "url": "https://chargedevs.com/",
+          "published_at": "2026-06-12T15:42:16Z",
+          "company": "A123",
+          "signal_level": "B"
+        }
+      ]
+    },
+    {
+      "hotspot_id": "H06",
+      "title": "华为 HarmonyOS 7 全面升级：Agent 架构重构 + 开发者生态爆发",
+      "summary": "HDC 2026 上，华为发布 HarmonyOS 7 Developer Beta，完成完整 Agent 架构重构，五维升级覆盖 AI、性能、互联、安全与开发者工具链；与此同时 Kimi 联合国有银行推出全球首张 AI 原生信用卡，国内科技巨头的 AI 生态布局进入快速落地期。",
+      "category": "single",
+      "overall_heat_score": 80,
+      "coverage": {
+        "source_count": 2,
+        "companies": [
+          "Huawei",
+          "Kimi"
+        ],
+        "platforms": [
+          "pandaily"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "HarmonyOS 7 Agent 架构重构是鸿蒙生态 AI 化里程碑",
+        "全球首张 AI 原生信用卡显示国内金融 AI 落地加速",
+        "开发者生态规模增长对国产软件替代有深远影响"
+      ],
+      "samples": [
+        {
+          "platform": "pandaily",
+          "title": "Huawei's HarmonyOS 7 Developer Beta Debuts With Full Agent Architecture Overhaul",
+          "url": "https://pandaily.com/",
+          "published_at": "2026-06-13T01:56:23Z",
+          "company": "Huawei",
+          "signal_level": "A"
+        },
+        {
+          "platform": "pandaily",
+          "title": "HDC 2026 Showcases HarmonyOS 7's Five-Dimensional Upgrade and Surging Ecosystem Innovation",
+          "url": "https://pandaily.com/",
+          "published_at": "2026-06-13T01:56:30Z",
+          "company": "Huawei",
+          "signal_level": "A"
+        },
+        {
+          "platform": "pandaily",
+          "title": "Kimi and State-Owned Bank Launch World's First AI-Native Credit Card",
+          "url": "https://pandaily.com/",
+          "published_at": "2026-06-13T01:56:46Z",
+          "company": "Kimi",
+          "signal_level": "A"
+        }
+      ]
+    }
+  ]
+}
